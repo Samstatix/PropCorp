@@ -142,6 +142,9 @@ Setup and run instructions will be added once the implementation stack is finali
 ## Author
 
 **Nur-A-Jannat Shuchi** (Student ID: 24203005)
+**Saymon Hasan** (Student ID: 24203250)
+**Tasnim zaman** (Student ID: 24203283)
+**Farhana akter Puspa** (Student ID: 24203310)
 BSc in Computer Science and Engineering, IUBAT, Dhaka, Bangladesh
 Course: Software Analysis and Design (Lab 02)
 
