@@ -146,6 +146,6 @@ Setup and run instructions will be added once the implementation stack is finali
 **Tasnim zaman** (Student ID: 24203283)
 **Farhana akter Puspa** (Student ID: 24203310)
 BSc in Computer Science and Engineering, IUBAT, Dhaka, Bangladesh
-Course: Software Analysis and Design (Lab 02)
+Course: Software Analysis and Design
 
 *Requirements gathered from the questionnaire answered by Tanzera Bashar, HR and Admin Manager, SK IT Centre. Used for academic purposes only.*
