@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Login - SK IT Centre</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="login-wrap">
+        <div class="login-box">
+            <h1>SK IT Centre</h1>
+            <p>Employee Attendance System</p>
+            <h2>Login</h2>
+            {{message}}
+            <form method="post" action="/login">
+                <label>Employee ID</label>
+                <input name="employee_id" required>
+                <label>Password</label>
+                <input type="password" name="password" required>
+                <button>Login</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,8 @@
+<h2>Monthly Report</h2>
+<form method="get" action="/reports">
+    <label>Month</label>
+    <input type="month" name="month" value="{{month}}">
+    <button>View Report</button>
+</form>
+<p><a class="button" href="{{download_link}}">Download CSV for Excel</a></p>
+{{report_rows}}

@@ -1,0 +1,9 @@
+<h2>My Leave Requests</h2>
+<form method="post" action="/leave">
+    <label>Start date</label><input type="date" name="start" required>
+    <label>End date</label><input type="date" name="end" required>
+    <label>Reason</label><textarea name="reason" required></textarea>
+    <button>Submit Leave Request</button>
+</form>
+<h3>My Previous Requests</h3>
+{{leave_rows}}
